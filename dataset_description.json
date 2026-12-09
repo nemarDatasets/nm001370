@@ -1,0 +1,23 @@
+{
+  "Name": "Invalid and Valid Deductive Processes",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Victor Rodriguez",
+    "Carmen Requena",
+    "Francisco Salto"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.17632/gm49mm6whw.1",
+      "URL": "https://data.mendeley.com/datasets/gm49mm6whw/1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1186/s40708-023-00194-8",
+    "https://data.mendeley.com/datasets/gm49mm6whw/1"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
