@@ -1,0 +1,76 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Victor Rodriguez": {},
+    "Carmen Requena": {
+      "orcid": "0000-0003-2427-8608"
+    },
+    "Francisco Salto": {
+      "orcid": "0000-0001-6316-1774"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/gm49mm6whw.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1186/s40708-023-00194-8",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001370",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001370",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Invalid and Valid Deductive Processes",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "763 MB (81 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "EEG recordings from healthy young adults performing logically valid and invalid deductive inference tasks, intended to compare neural activity between the two kinds of deductive process. This BIDS conversion contains 40 recordings from 20 subject labels (about 4.34 hours of data at 200 Hz) with event markers. It is derived from the original Mendeley Data release and accompanies an exploratory study of the electrical correlates of logical complexity.",
+  "methods_description": "Original EEGLAB-struct .mat files were converted to BrainVision format (float32) at a 200 Hz sampling rate. Channel names and sampling rate were taken from the EEG structure, and event markers were written to events.tsv. No filtering, resampling or re-referencing was applied.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "deductive reasoning"
+    },
+    {
+      "term": "logical inference"
+    },
+    {
+      "term": "valid and invalid inference"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "2e1051cc6abea8d53f89e3d3d6fde76084e4db67b461f4fc3bd58cb99a0fe38a"
+}
