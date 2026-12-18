@@ -1,4 +1,4 @@
-1.0.4 2026-12-16
+1.0.4 2026-12-18
   - Cure README/LICENSE/GeneratedBy metadata and sync Version.
 
 1.0.3 2026-12-11
@@ -18,3 +18,4 @@
 
 1.0.0 2026-12-09
   - NEMAR BIDS conversion of Invalid and Valid Deductive Processes (DOI 10.17632/gm49mm6whw.1): MATLAB/HDF5/NumPy arrays rewritten as BrainVision float32.
+  - Synced README ethics passages with dataset_description.json (University of Leon 0-181).

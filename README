@@ -26,7 +26,7 @@ Participant count: the 20 subject labels come from the upstream file and folder 
 - 7691 event markers/labels stored in the source files are written to `events.tsv` and the annotations. Their values are the codes stored in the files; what each code means is described in the upstream record or its publication, not in the files.
 
 ## Ethics
-No ethics statement was found in the source record or its publication. The `EthicsApprovals` field is therefore left out.
+Ethics approval: University of León ethics committee (approval 0-181), as recorded in `dataset_description.json`.
 
 ## What was left out
 The upstream record lists no other files. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
