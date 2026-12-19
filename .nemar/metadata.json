@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Invalid and Valid Deductive Processes",
-  "description": "EEG recordings from 20 participants performing logical deduction tasks involving logically valid and invalid inferences. The dataset supports exploratory analysis of the electrical brain activity associated with logical complexity in deductive reasoning. Data are organized in BIDS format and comprise 40 recordings.",
+  "description": "EEG recordings from 20 participants performing logical deduction tasks involving logically valid and invalid inferences. The dataset comprises 40 recordings in BIDS format and supports exploratory analysis of the electrical correlates of logical complexity in deductive reasoning. It was converted from a Mendeley Data archive and accompanies a Brain Informatics paper.",
   "methods_description": "Original EEGLAB .mat recordings (data, srate, chanlocs, event) were converted to BrainVision float32 files at 200 Hz. No filtering, resampling or re-referencing was applied. Event markers are stored in events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
@@ -30,6 +30,11 @@
     },
     {
       "term": "logical complexity"
+    },
+    {
+      "term": "Cognition",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003071"
     }
   ],
   "related_identifiers": [
@@ -72,5 +77,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "dd277c88da936bc827ebad0060c7cd00a8946d6a03733dbb3f746dbc8c3092ed"
+  "source_hash": "c83b63fceb6d8a8bb8d279fc293080d226500272a1127bb206471ee95089eb00"
 }
