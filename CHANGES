@@ -1,21 +1,2 @@
-1.0.4 2026-12-18
-  - Cure README/LICENSE/GeneratedBy metadata and sync Version.
-
-1.0.3 2026-12-11
-  - Cure .gitattributes, metadata/SourceDatasets version, regular-Git BrainVision headers, and 4-file derivatives/neuralreport/ QC.
-
-1.0.2 2026-12-11
-  - Added verbatim EthicsApprovals from https://doi.org/10.1186/s40708-023-00194-8, .gitattributes, regular-Git headers, and 4-file derivatives/neuralreport/ QC.
-
-1.0.1 2026-12-09
-  - normalized SourceDatasets DOI to bare identifier.
-  - added README citation section.
-  - generated factual overview section from dataset metadata.
-  - generated factual conversion section from dataset metadata.
-  - added conditional licence and ethics status section.
-  - added factual at-a-glance summary.
-  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
-
-1.0.0 2026-12-09
-  - NEMAR BIDS conversion of Invalid and Valid Deductive Processes (DOI 10.17632/gm49mm6whw.1): MATLAB/HDF5/NumPy arrays rewritten as BrainVision float32.
-  - Synced README ethics passages with dataset_description.json (University of Leon 0-181).
+1.0.4 2026-12-19
+  - Explained 20 subject labels / 40 recordings mapping (19 analyzed + 1 excluded) and removed stale ethics line in README.
