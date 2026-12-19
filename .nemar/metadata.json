@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Invalid and Valid Deductive Processes",
-  "description": "EEG recordings from healthy young adults performing logically valid and invalid deductive inference tasks, intended to compare neural activity between the two kinds of deductive process. The BIDS release contains 40 recordings from 20 subject labels (about 4.3 hours at 200 Hz), converted from EEGLAB-structured .mat files of the original Mendeley Data deposit.",
-  "methods_description": "Original EEGLAB-structured .mat recordings (200 Hz, microvolt units) were converted to BrainVision float32 files without filtering, resampling or re-referencing. Event markers from the source files were written to events.tsv. Data were collected under University of León ethics approval.",
+  "description": "This dataset contains EEG recordings used to compare neural activity during logically valid and logically invalid deductive inference. It includes 40 recordings from 20 subject labels (19 healthy young participants analyzed in the associated study, plus one recording excluded from that analysis). The recordings were sampled at 200 Hz and converted to BIDS from the original EEGLAB-format files.",
+  "methods_description": "Original EEGLAB .mat recordings (data, srate, chanlocs, event) were converted to BrainVision float32 files at 200 Hz. No filtering, resampling or re-referencing was applied. Event markers are stored in events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -29,9 +29,7 @@
       "term": "valid and invalid inference"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "logical complexity"
     }
   ],
   "related_identifiers": [
@@ -74,5 +72,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "8f596fbbfd9282cce06ac5509c91e736c3a23f4579addf7b1757547dff995a49"
+  "source_hash": "9df84f0211d150775cf79732ec56b6999ab8f0d31e786bb244481bf663185536"
 }
