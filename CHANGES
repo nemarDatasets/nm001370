@@ -1,2 +1,5 @@
+1.0.5 2026-12-19
+  - Synced README with exact BIDS counts (20 participants, 40 recordings).
+
 1.0.4 2026-12-19
   - Explained 20 subject labels / 40 recordings mapping (19 analyzed + 1 excluded) and removed stale ethics line in README.

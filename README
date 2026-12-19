@@ -47,3 +47,9 @@ Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars; signal values we
 
 ## Subject Label Mapping (Aggregate)
 The 40 recordings across 20 subject labels in this BIDS release correspond to the 19 participants analyzed in the source paper plus 1 anomalous recording that was excluded from the paper's analysis but preserved in the upstream release.
+
+## Verified BIDS Counts
+
+- Participants: 20
+- Sessions: 0
+- Recordings: 40
