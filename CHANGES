@@ -1,3 +1,6 @@
+1.0.6 2026-12-19
+  - Rewrote README IN-PLACE with exact consistent counts (20 participants, 40 recordings).
+
 1.0.5 2026-12-19
   - Synced README with exact BIDS counts (20 participants, 40 recordings).
 
