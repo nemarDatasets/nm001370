@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Invalid and Valid Deductive Processes",
-  "description": "This dataset contains EEG recordings used to compare neural activity during logically valid and logically invalid deductive inference. It includes 40 recordings from 20 subject labels (19 healthy young participants analyzed in the associated study, plus one recording excluded from that analysis). The recordings were sampled at 200 Hz and converted to BIDS from the original EEGLAB-format files.",
+  "description": "EEG recordings from 20 participants performing logical deduction tasks involving logically valid and invalid inferences. The dataset supports exploratory analysis of the electrical brain activity associated with logical complexity in deductive reasoning. Data are organized in BIDS format and comprise 40 recordings.",
   "methods_description": "Original EEGLAB .mat recordings (data, srate, chanlocs, event) were converted to BrainVision float32 files at 200 Hz. No filtering, resampling or re-referencing was applied. Event markers are stored in events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
@@ -72,5 +72,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "9df84f0211d150775cf79732ec56b6999ab8f0d31e786bb244481bf663185536"
+  "source_hash": "dd277c88da936bc827ebad0060c7cd00a8946d6a03733dbb3f746dbc8c3092ed"
 }
