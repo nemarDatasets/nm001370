@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Invalid and Valid Deductive Processes",
-  "description": "EEG dataset comparing neural activity during logically valid and invalid deductive inference in healthy young adults. It contains 40 recordings from 20 subject labels (about 4.34 hours of data) at 200 Hz, converted to BIDS from the original Mendeley Data release. Recordings are split into valid and invalid deduction tasks, with event markers provided for analysis of logical complexity.",
-  "methods_description": "Original EEGLAB-structure .mat recordings (200 Hz) from healthy young controls were converted to BrainVision format (float32) with BIDS sidecars. No filtering, resampling, or re-referencing was applied. Event markers from the source files were written to events.tsv.",
+  "description": "EEG recordings from healthy young adults performing logically valid and invalid deductive inference tasks, intended to compare neural activity between the two kinds of deductive process. The BIDS release contains 40 recordings from 20 subject labels (about 4.3 hours at 200 Hz), converted from EEGLAB-structured .mat files of the original Mendeley Data deposit.",
+  "methods_description": "Original EEGLAB-structured .mat recordings (200 Hz, microvolt units) were converted to BrainVision float32 files without filtering, resampling or re-referencing. Event markers from the source files were written to events.tsv. Data were collected under University of León ethics approval.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,10 +26,12 @@
       "term": "logical inference"
     },
     {
-      "term": "valid and invalid deduction"
+      "term": "valid and invalid inference"
     },
     {
-      "term": "logical complexity"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -72,5 +74,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "0686fbeeb384c73546cc96992f7071ffb8b2d322ccb0b7efae25c6a2072d5ad9"
+  "source_hash": "8f596fbbfd9282cce06ac5509c91e736c3a23f4579addf7b1757547dff995a49"
 }
