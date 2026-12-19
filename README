@@ -12,3 +12,7 @@ This BIDS dataset (`nm001370`) contains EEG recordings converted to BIDS format.
 ## Organization
 
 Data are organized in standard BIDS layout with 20 `sub-*` directories, `eeg/` subdirectories containing 40 recordings, `participants.tsv`, `dataset_description.json`, and `CHANGES`.
+
+## Cohort & Recording Scope
+
+The linked Mendeley EEG v1 archive contains 40 EEG recordings organized under 20 BIDS subject labels (`sub-01`..`sub-20`), whereas the companion paper reports 19 controls in its final analysis (1 recording excluded from analysis).
