@@ -17,3 +17,6 @@ Data are organized in BIDS format under `sub-<label>/eeg/` with `_eeg.vhdr`, `_e
 
 ## Authors Note
 Listed authors: Victor Rodriguez, Carmen Requena, Francisco Salto. While the upstream source registry metadata lists a single primary creator, the second and third authors are credited from the associated study/publication.
+
+## Subject Count Note
+This BIDS release contains 20 subject folders (`sub-097` through `sub-116`, 1 EEG recording each), matching all 20 subject recordings in the upstream OSF archive; the associated publication reports 19 participants after study-level exclusion.
