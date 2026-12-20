@@ -2,7 +2,7 @@
 	- Removed duplicate bare README file and documented the 20-subject BIDS mapping vs. 19-participant paper count in README.md.
 
 1.0.3	2026-12-20
-	- Added full README.md describing deductive reasoning task, stimuli/events, BrainVision 64ch 200Hz setup, file layout, and author attribution note.
+	- Added full README.md describing deductive reasoning task, stimuli and events, BrainVision 64ch 200Hz setup, file layout, and author attribution note.
 
 1.0.0	2026-12-01
 	- Initial BIDS conversion of the Invalid and Valid Deductive Processes EEG dataset.
