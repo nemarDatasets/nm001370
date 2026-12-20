@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Invalid and Valid Deductive Processes",
-  "description": "EEG recordings from 20 participants performing logical deduction tasks involving logically valid and invalid inferences. The dataset comprises 40 recordings in BIDS format and supports exploratory analysis of the electrical correlates of logical complexity in deductive reasoning. It was converted from a Mendeley Data archive and accompanies a Brain Informatics paper.",
-  "methods_description": "Original EEGLAB .mat recordings (data, srate, chanlocs, event) were converted to BrainVision float32 files at 200 Hz. No filtering, resampling or re-referencing was applied. Event markers are stored in events.tsv.",
+  "description": "EEG recordings from 20 participants performing a deductive reasoning task that contrasted logically valid and invalid arguments. The dataset contains 40 BrainVision recordings with 64 EEG channels sampled at 200 Hz, with stimulus and response markers provided in BIDS events files. It supports investigation of the electrophysiological correlates of logical complexity and deductive inference.",
+  "methods_description": "EEG was recorded with a BrainVision amplifier using 64 channels at a 200 Hz sampling rate while participants evaluated valid and invalid deductive arguments. Stimulus and condition/response markers are stored in events.tsv and BrainVision .vmrk files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,10 +26,12 @@
       "term": "logical inference"
     },
     {
-      "term": "valid and invalid inference"
+      "term": "valid and invalid deduction"
     },
     {
-      "term": "logical complexity"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "Cognition",
@@ -77,5 +79,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "c83b63fceb6d8a8bb8d279fc293080d226500272a1127bb206471ee95089eb00"
+  "source_hash": "91e839be2aa95b5b2d04231ef4845aab0573f4ea2c58916216ebb50606d3ca03"
 }
