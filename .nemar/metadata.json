@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Invalid and Valid Deductive Processes",
-  "description": "EEG recordings from 20 participants performing a deductive reasoning task that contrasted logically valid and invalid arguments. The dataset contains 40 BrainVision recordings with 64 EEG channels sampled at 200 Hz, with stimulus and response markers provided in BIDS events files. It supports investigation of the electrophysiological correlates of logical complexity and deductive inference.",
-  "methods_description": "EEG was recorded with a BrainVision amplifier using 64 channels at a 200 Hz sampling rate while participants evaluated valid and invalid deductive arguments. Stimulus and condition/response markers are stored in events.tsv and BrainVision .vmrk files.",
+  "description": "EEG recordings from 20 participants performing a deductive reasoning task that involved evaluating logically valid and invalid arguments. Data were acquired with a 64-channel BrainVision system at 200 Hz and are organized in BIDS format with event markers for stimuli and responses. The dataset supports investigation of the electrophysiological correlates of logical complexity in deductive inference.",
+  "methods_description": "64-channel EEG was recorded with a BrainVision amplifier at a 200 Hz sampling rate while participants evaluated valid and invalid deductive arguments. Stimulus and response markers are stored in BrainVision .vmrk files and BIDS events.tsv files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,7 +26,7 @@
       "term": "logical inference"
     },
     {
-      "term": "valid and invalid deduction"
+      "term": "valid and invalid deductions"
     },
     {
       "term": "Electroencephalography",
@@ -79,5 +79,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "91e839be2aa95b5b2d04231ef4845aab0573f4ea2c58916216ebb50606d3ca03"
+  "source_hash": "4a6523ac98f4879ab6646c53bca659c15252b19f7726e2b562fa11edaa105ec7"
 }
