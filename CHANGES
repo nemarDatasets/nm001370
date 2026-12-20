@@ -1,11 +1,2 @@
-1.0.7 2026-12-19
-  - Explained 20 BIDS subject labels (40 recordings) vs 19 controls in companion paper.
-
-1.0.6 2026-12-19
-  - Rewrote README IN-PLACE with exact consistent counts (20 participants, 40 recordings).
-
-1.0.5 2026-12-19
-  - Synced README with exact BIDS counts (20 participants, 40 recordings).
-
-1.0.4 2026-12-19
-  - Explained 20 subject labels / 40 recordings mapping (19 analyzed + 1 excluded) and removed stale ethics line in README.
+1.0.3	2026-12-20
+  - Added full README.md describing deductive reasoning task, stimuli/events, BrainVision 64ch 200Hz setup, file layout, and author attribution note.
