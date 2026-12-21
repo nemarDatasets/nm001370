@@ -1,3 +1,6 @@
+1.0.6	2026-12-21
+	- Fixed README.md Subject Count Note (2 recordings each = 40 total, Mendeley Data 10.17632/gm49mm6whw.1) and added complete file inventory listing LICENSE, participants.json, sub-*_scans.tsv, *_events.json, and derivatives/neuralreport/.
+
 1.0.5	2026-12-20
 	- Standardized event value->trial_type mapping across all *_events.tsv files (codes 1..6) and documented the verbatim University of León Ethics Committee approval (0-181, PMC10247637) in README.md and dataset_description.json.
 
