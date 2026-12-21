@@ -26,6 +26,6 @@ This BIDS release contains 20 subject folders (`sub-097` through `sub-116`, 2 EE
 From Rodriguez, Requena, & Salto (2023), *Brain Informatics* (`doi:10.1186/s40708-023-00194-8`, `PMC10247637`, Methods): "All participants signed an informed consent form before their participation in this study, following the guidelines of the Declaration of Helsinki. The project was approved by the University of León and received the approval of the Ethics Committee (the code of ethics for research is 0-181, dated 11-06-2019)."
 
 ## Complete File Inventory
-- Root files: `dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `LICENSE`, `README.md`, `task-invalid_events.json`, `task-valid_events.json`
-- Per-subject: `sub-*/sub-*_scans.tsv` and `sub-*/eeg/` (`_eeg.{vhdr,vmrk,eeg}`, `_eeg.json`, `_channels.tsv`, `_events.tsv`)
+- Root files: `dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `LICENSE`, `README.md`
+- Per-subject: `sub-*/sub-*_scans.tsv` and `sub-*/eeg/` (`_eeg.{vhdr,vmrk,eeg}`, `_eeg.json`, `_channels.tsv`, `_events.tsv`, `_events.json`), one set per recording, for example `sub-097/eeg/sub-097_task-invalid_events.json` and `sub-097/eeg/sub-097_task-valid_events.json`
 - Derivatives: `derivatives/neuralreport/` (`README.md`, `dataset_description.json`, `report.html`, `summary.json`)
