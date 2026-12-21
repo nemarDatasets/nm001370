@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Invalid and Valid Deductive Processes",
-  "description": "EEG recordings from 20 participants performing a deductive reasoning task with logically valid and invalid arguments. Data were recorded with a 64-channel BrainVision system at 200 Hz and are organized in BIDS format with one valid-task and one invalid-task recording per participant. The dataset supports investigation of the electrophysiological correlates of logical complexity and deductive inference.",
-  "methods_description": "64-channel EEG recorded with a BrainVision amplifier at a 200 Hz sampling rate while participants evaluated valid and invalid deductive arguments. Stimulus and response markers are stored in events.tsv and BrainVision .vmrk files. All participants gave informed consent and the study was approved by the University of León ethics committee.",
+  "description": "EEG recordings from a deductive reasoning experiment in which participants evaluated logically valid and invalid deductive arguments. The dataset contains 40 BrainVision recordings (two per participant, task-valid and task-invalid) from 20 participant labels, acquired with 64 channels at 200 Hz. It supports investigation of the electrophysiological correlates of logical complexity and deductive inference.",
+  "methods_description": "EEG was recorded with a BrainVision amplifier using 64 EEG channels at a 200 Hz sampling rate while participants performed a deductive reasoning task on valid and invalid arguments. Stimulus and response markers are stored in BIDS events files and BrainVision marker files. All participants gave informed consent and the study was approved by the University of León Ethics Committee.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -74,5 +74,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "809fd377f1fb5f4af1c6b6224099b9ad81d9c0e998eb97c211fde8140fdaa86a"
+  "source_hash": "b0ad16107c3aea8788f0eb18222e84ca9441eed3357955a46879ef31e1981376"
 }
