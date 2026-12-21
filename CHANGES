@@ -1,3 +1,6 @@
+1.0.5	2026-12-20
+	- Standardized event value->trial_type mapping across all *_events.tsv files (codes 1..6) and documented the verbatim University of León Ethics Committee approval (0-181, PMC10247637) in README.md and dataset_description.json.
+
 1.0.4	2026-12-20
 	- Removed duplicate bare README file and documented the 20-subject BIDS mapping vs. 19-participant paper count in README.md.
 

@@ -20,3 +20,7 @@ Listed authors: Victor Rodriguez, Carmen Requena, Francisco Salto. While the ups
 
 ## Subject Count Note
 This BIDS release contains 20 subject folders (`sub-097` through `sub-116`, 1 EEG recording each), matching all 20 subject recordings in the upstream OSF archive; the associated publication reports 19 participants after study-level exclusion.
+
+## Ethics
+
+From Rodriguez, Requena, & Salto (2023), *Brain Informatics* (`doi:10.1186/s40708-023-00194-8`, `PMC10247637`, Methods): "All participants signed an informed consent form before their participation in this study, following the guidelines of the Declaration of Helsinki. The project was approved by the University of León and received the approval of the Ethics Committee (the code of ethics for research is 0-181, dated 11-06-2019)."
