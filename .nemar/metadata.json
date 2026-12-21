@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Invalid and Valid Deductive Processes",
-  "description": "EEG recordings from 20 participants performing a deductive reasoning task that required evaluating valid and invalid deductive arguments. Data were acquired with a 64-channel BrainVision system at 200 Hz and are organized in BIDS format with event markers for stimulus presentation and responses. The dataset supports investigation of the neural correlates of valid versus invalid deduction.",
-  "methods_description": "64-channel EEG recorded with a BrainVision amplifier at a 200 Hz sampling rate while participants evaluated valid and invalid deductive arguments. Stimulus and condition/response markers are stored in events.tsv and BrainVision .vmrk files.",
+  "description": "EEG recordings from 20 participants performing a deductive reasoning task with logically valid and invalid arguments. Data were recorded with a 64-channel BrainVision system at 200 Hz and are organized in BIDS format with one valid-task and one invalid-task recording per participant. The dataset supports investigation of the electrophysiological correlates of logical complexity and deductive inference.",
+  "methods_description": "64-channel EEG recorded with a BrainVision amplifier at a 200 Hz sampling rate while participants evaluated valid and invalid deductive arguments. Stimulus and response markers are stored in events.tsv and BrainVision .vmrk files. All participants gave informed consent and the study was approved by the University of León ethics committee.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,20 +23,15 @@
       "term": "deductive reasoning"
     },
     {
-      "term": "valid deduction"
+      "term": "logical inference"
     },
     {
-      "term": "invalid deduction"
+      "term": "valid and invalid deduction"
     },
     {
       "term": "Electroencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Cognition",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003071"
     }
   ],
   "related_identifiers": [
@@ -79,5 +74,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "17c8a80e49dbd2f67e615191b0ecdd5c624ba6c45f7d05d81d78fa93963a4fb2"
+  "source_hash": "809fd377f1fb5f4af1c6b6224099b9ad81d9c0e998eb97c211fde8140fdaa86a"
 }
