@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Invalid and Valid Deductive Processes",
-  "description": "EEG recordings from 20 participants performing a deductive reasoning task that involved evaluating logically valid and invalid arguments. Data were acquired with a 64-channel BrainVision system at 200 Hz and are organized in BIDS format with event markers for stimuli and responses. The dataset supports investigation of the electrophysiological correlates of logical complexity in deductive inference.",
-  "methods_description": "64-channel EEG was recorded with a BrainVision amplifier at a 200 Hz sampling rate while participants evaluated valid and invalid deductive arguments. Stimulus and response markers are stored in BrainVision .vmrk files and BIDS events.tsv files.",
+  "description": "EEG recordings from 20 participants performing a deductive reasoning task that required evaluating valid and invalid deductive arguments. Data were acquired with a 64-channel BrainVision system at 200 Hz and are organized in BIDS format with event markers for stimulus presentation and responses. The dataset supports investigation of the neural correlates of valid versus invalid deduction.",
+  "methods_description": "64-channel EEG recorded with a BrainVision amplifier at a 200 Hz sampling rate while participants evaluated valid and invalid deductive arguments. Stimulus and condition/response markers are stored in events.tsv and BrainVision .vmrk files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,10 +23,10 @@
       "term": "deductive reasoning"
     },
     {
-      "term": "logical inference"
+      "term": "valid deduction"
     },
     {
-      "term": "valid and invalid deductions"
+      "term": "invalid deduction"
     },
     {
       "term": "Electroencephalography",
@@ -79,5 +79,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "4a6523ac98f4879ab6646c53bca659c15252b19f7726e2b562fa11edaa105ec7"
+  "source_hash": "17c8a80e49dbd2f67e615191b0ecdd5c624ba6c45f7d05d81d78fa93963a4fb2"
 }
