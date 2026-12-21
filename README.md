@@ -19,7 +19,7 @@ Data are organized in BIDS format under `sub-<label>/eeg/` with `_eeg.vhdr`, `_e
 Listed authors: Victor Rodriguez, Carmen Requena, Francisco Salto. While the upstream source registry metadata lists a single primary creator, the second and third authors are credited from the associated study/publication.
 
 ## Subject Count Note
-This BIDS release contains 20 subject folders (`sub-097` through `sub-116`, 2 EEG recordings each: `task-invalid` and `task-valid`, 40 BrainVision EEG recordings total), matching all 20 participants in the upstream Mendeley Data archive (10.17632/gm49mm6whw.1); the associated publication reports 19 participants after study-level exclusion.
+This BIDS release contains 20 subject folders (`sub-097` through `sub-116`, 2 EEG recordings each: `task-invalid` and `task-valid`, 40 BrainVision EEG recordings total), one per participant label in the upstream Mendeley Data archive (10.17632/gm49mm6whw.1), which holds 40 files (`Invalid_097.mat` to `Invalid_116.mat` and `Valid_097.mat` to `Valid_116.mat`). The archive description says the data come "from 19 healthy young controls". The associated publication (PMC10247637, Methods) reports "19 young right-handed subjects (10 males and 9 females)" and states: "One anomalous register was excluded from the final analysis." Neither source says which of the 20 labels accounts for the difference between 20 labels and 19 participants.
 
 ## Ethics
 
