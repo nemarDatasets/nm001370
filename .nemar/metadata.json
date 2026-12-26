@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Invalid and Valid Deductive Processes",
-  "description": "EEG recordings from a deductive reasoning experiment in which participants evaluated logically valid and invalid deductive arguments. The dataset contains 40 BrainVision recordings (two per participant, task-valid and task-invalid) from 20 participant labels, acquired with 64 channels at 200 Hz. It supports investigation of the electrophysiological correlates of logical complexity and deductive inference.",
-  "methods_description": "EEG was recorded with a BrainVision amplifier using 64 EEG channels at a 200 Hz sampling rate while participants performed a deductive reasoning task on valid and invalid arguments. Stimulus and response markers are stored in BIDS events files and BrainVision marker files. All participants gave informed consent and the study was approved by the University of León Ethics Committee.",
+  "description": "EEG recordings from a deductive reasoning experiment in which participants evaluated logically valid and invalid deductive arguments. The dataset contains 40 BrainVision recordings (valid and invalid task conditions) from 20 participant labels, acquired with 64 channels at 200 Hz. It supports investigation of the electrophysiological correlates of logical complexity in deductive inference.",
+  "methods_description": "EEG was recorded with a 64-channel amplifier (Neuronic System, Cuba) at a 200 Hz sampling rate and stored in BrainVision format. Participants performed a deductive reasoning task with valid and invalid arguments, and stimulus and response markers are provided in events files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -62,7 +62,7 @@
     "eeg"
   ],
   "sizes": [
-    "763 MB (81 files)"
+    "763 MB (41 files)"
   ],
   "formats": [
     ".eeg",
@@ -74,5 +74,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "b0ad16107c3aea8788f0eb18222e84ca9441eed3357955a46879ef31e1981376"
+  "source_hash": "46fc6e44160c0958911d091f12515024f09ddc26ecba3e1c538e131e48e6ebb7"
 }
