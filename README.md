@@ -10,7 +10,7 @@ Participants performed a deductive reasoning task evaluating valid and invalid d
 - **Format:** BrainVision (`.vhdr`, `.vmrk`, `.eeg`)
 - **Channels:** 64 EEG channels
 - **Sampling Rate:** 200 Hz
-- **Amplifier:** BrainVision EEG amplifier
+- **Amplifier:** 64-channel amplifier (Neuronic System, Cuba), as reported in the associated publication (PMC10247637)
 
 ## File Layout
 Data are organized in BIDS format under `sub-<label>/eeg/` with `_eeg.vhdr`, `_eeg.vmrk`, `_eeg.eeg`, `_eeg.json`, `_channels.tsv`, and `_events.tsv` per recording, plus `dataset_description.json`, `participants.tsv`, `README.md`, and `CHANGES`.
