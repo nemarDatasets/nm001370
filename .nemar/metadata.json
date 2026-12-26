@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Invalid and Valid Deductive Processes",
-  "description": "EEG recordings from a deductive reasoning experiment in which participants evaluated logically valid and invalid deductive arguments. The dataset contains 40 BrainVision recordings (valid and invalid task conditions) from 20 participant labels, acquired with 64 channels at 200 Hz. It supports investigation of the electrophysiological correlates of logical complexity in deductive inference.",
-  "methods_description": "EEG was recorded with a 64-channel amplifier (Neuronic System, Cuba) at a 200 Hz sampling rate and stored in BrainVision format. Participants performed a deductive reasoning task with valid and invalid arguments, and stimulus and response markers are provided in events files.",
+  "description": "EEG recordings from a deductive reasoning experiment in which participants evaluated logically valid and invalid deductive arguments. The dataset contains 40 BrainVision recordings (a valid and an invalid task recording for each of 20 subject labels), acquired with 64 EEG channels at 200 Hz. It supports the study of electrophysiological correlates of logical complexity in deductive inference.",
+  "methods_description": "EEG was recorded with a 64-channel amplifier (Neuronic System, Cuba) at a 200 Hz sampling rate and stored in BrainVision format. Participants performed a deductive reasoning task with valid and invalid arguments. Stimulus and response markers are provided in the events files. All participants gave informed consent, and the study was approved by the University of León ethics committee.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,6 +32,11 @@
       "term": "Electroencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Cognition",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003071"
     }
   ],
   "related_identifiers": [
@@ -74,5 +79,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "46fc6e44160c0958911d091f12515024f09ddc26ecba3e1c538e131e48e6ebb7"
+  "source_hash": "44ad6f68b1e2192223f3b0213e8da4852e7f78d8d5d1220a8fb8a9ef366a3f74"
 }
